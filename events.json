@@ -1,15 +1,5 @@
 [
   {
-    "id": "3bd4c46230470f6b",
-    "date": "2026-12-01",
-    "weekday": "火",
-    "message": "1 科学 2 論国 3 ネ活(情科)",
-    "n7": true,
-    "n3": true,
-    "n1": true,
-    "n0": true
-  },
-  {
     "id": "216f68559eb1da92",
     "date": "2026-12-02",
     "weekday": "水",
@@ -17,7 +7,7 @@
     "n7": true,
     "n3": true,
     "n1": true,
-    "n0": false
+    "n0": true
   },
   {
     "id": "920da6459e9973ea",
@@ -26,7 +16,7 @@
     "message": "1 文国 2 英コミュ 3 グ経(情科)  選択科目(商科)",
     "n7": true,
     "n3": true,
-    "n1": false,
+    "n1": true,
     "n0": false
   },
   {
